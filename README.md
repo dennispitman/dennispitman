@@ -1,4 +1,4 @@
-# dennispitman
+# Dennis Pitman
 
 # ToDo
 
